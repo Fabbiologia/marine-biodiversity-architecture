@@ -1,0 +1,16 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Make the Word document (render manuscript)",
+      "detail": "Turns 4_Write-the-paper/manuscript.md into manuscript.docx, with citations + reference list.",
+      "type": "shell",
+      "command": "pandoc",
+      "args": ["manuscript.md", "-o", "manuscript.docx", "--citeproc"],
+      "options": { "cwd": "${workspaceFolder}/4_Write-the-paper" },
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "shared", "clear": true },
+      "problemMatcher": []
+    }
+  ]
+}

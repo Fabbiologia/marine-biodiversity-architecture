@@ -1,0 +1,10 @@
+{
+  "//": "When you open this folder, VS Code will offer to install these. Click 'Install All'.",
+  "recommendations": [
+    "reditorsupport.r",
+    "notzaki.pandocciter",
+    "yzhang.markdown-all-in-one",
+    "quarto.quarto",
+    "tomoki1207.pdf"
+  ]
+}

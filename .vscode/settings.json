@@ -1,0 +1,19 @@
+{
+  // ---------- R ----------
+  "r.bracketedPaste": true,
+  "r.sessionWatcher": true,
+  "r.alwaysUseActiveTerminal": false,
+  // Optional upgrade: if you install 'radian' (a nicer R console), uncomment the next line:
+  // "r.rterm.mac": "/usr/local/bin/radian",
+
+  // ---------- Markdown writing ----------
+  "[markdown]": {
+    "editor.wordWrap": "on",
+    "editor.quickSuggestions": { "comments": false, "strings": true, "other": true }
+  },
+
+  // ---------- Citations ----------
+  // Pandoc Citer reads your .bib file, so typing '@' shows your references to pick from.
+  "pandocciter.externalRefFiles": ["1_Read-papers/reading-list.bib"],
+  "pandocciter.useDefaultBib": false
+}

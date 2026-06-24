@@ -1,0 +1,7 @@
+number,authors,year,title,journal,link_or_doi,keep_after_abstract,keep_after_full_read,structure_type,design_feature,notes
+1,Bishop et al.,2022,Complexity-biodiversity relationships on marine urban structures,Phil Trans R Soc B,10.1098/rstb.2021.0393,yes,yes,Seawall,CREV / POOL,EXAMPLE ROW — rockpool & crevice panels had the highest richness
+2,Vozzo et al.,2025,Ecological effects of habitat complexity vary with intertidal elevation,(Dryad dataset),10.5061/dryad.9p8cz8wtr,yes,yes,Seawall,POOL / SHADE,EXAMPLE ROW — this is the seawall-study data in folder 2_Data
+3,,,,,,,,,,
+4,,,,,,,,,,
+5,,,,,,,,,,
+6,,,,,,,,,,

@@ -1,0 +1,5 @@
+study_id,author_year,design_feature,structure,outcome,direction,notes
+S001,Bishop et al. 2022,CREV,Seawall,Richness,positive,EXAMPLE — rockpool/crevice panels had highest richness
+S001,Bishop et al. 2022,POOL,Seawall,Richness,positive,EXAMPLE — same study also tested pools
+S002,Chee et al. 2020,POOL,Revetment,Richness,positive,EXAMPLE — drilled rock pools 5/12 cm
+S003,Strain et al. 2018,TEXT,Multiple,Abundance,mixed,EXAMPLE — big review; effect varies by animal type
