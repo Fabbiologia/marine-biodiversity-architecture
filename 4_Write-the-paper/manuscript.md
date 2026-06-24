@@ -1,9 +1,12 @@
 ---
 title: "From Grey to Living Infrastructure: an evidence-based architectural design typology for marine biodiversity enhancement on coastal structures"
 author:
-  - "Aubree [Surname]^1^"
-  - "[My name]^2^"
+  - "Aubree Burmeister^1^"
+  - "Fabio Favoretto^2^"
 date: "2026"
+affiliations: 
+  - ^1^ = [your school/college]; 
+  - ^2^ = Center for Marine Biology and Conservation Science, University of Plymouth
 abstract: |
   *[Write this LAST — about 200 words. Summarise: the problem, what you did,
   the two datasets, your main findings, and the design implications.]*
@@ -26,7 +29,7 @@ HOW TO USE THIS TEMPLATE  (delete this whole comment block before submitting)
 • To MAKE THE WORD DOCUMENT: press  Cmd+Shift+B  (Terminal ▸ Run Build Task)
   and pick "Make the Word document". It creates manuscript.docx in this folder.
 • Replace every *[italic placeholder]* with your own writing.
-• Affiliations: ^1^ = your school/college; ^2^ = University of Plymouth.
+• .
 • Target journal: Ecological Solutions and Evidence (check its author guide and
   adjust section order / word limits if needed).
 ====================================================================== -->
